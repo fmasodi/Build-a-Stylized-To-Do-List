@@ -1,0 +1,68 @@
+
+body {
+  background-color: #e8eef5;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #243b53;
+}
+
+.todo-list {
+  list-style-type: none;
+  background-color: white;
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px #cccccc;
+}
+
+.todo-list > li {
+  background-color: #e5f0fa;
+  margin-bottom: 15px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  font-size: 18px;
+  font-weight: bold;
+  color: #243b53;
+}
+
+input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.sub-item {
+  margin-top: 12px;
+  padding-left: 35px;
+  list-style-type: square;
+}
+
+a {
+  text-decoration: none;
+}
+
+.sub-item-link:link {
+  color: blue;
+}
+
+.sub-item-link:visited {
+  color: purple;
+}
+
+.sub-item-link:hover {
+  color: green;
+}
+
+.sub-item-link:focus {
+  outline: 2px solid orange;
+}
+
+.sub-item-link:active {
+  color: red;
+}
